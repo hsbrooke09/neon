@@ -1,0 +1,57 @@
+/* Base Styles - DO NOT DELETE */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  background-color: #020617; /* very dark blue */
+  color: #e5e7eb; /* light gray */
+  text-align: center;
+  padding: 1.5rem;
+}
+
+h1 {
+  margin-bottom: 1.5rem;
+  letter-spacing: 2px;
+}
+
+div {
+  width: 150px;
+  height: 150px;
+  margin: 10px auto;
+  border: 6px solid #22d3ee; /* neon cyan */
+  box-shadow: 0 0 10px rgba(34, 211, 238, 0.5);
+}
+
+#sign {
+  background-color: #0f172a; /* dark panel */
+}
+
+#button {
+  background-color: #22c55e; /* green button */
+}
+
+#loader {
+  background-color: #eab308; /* yellow loader */
+}
+
+#orbit {
+  background-color: #6366f1; /* indigo orb */
+}
+
+#badge {
+  background-color: #f97316; /* orange alert badge */
+}
+
+/* START BELOW THIS LINE */
+
+#sign {
+    transition: transform 0.8s ease-in-out, boxshadow 0.8s ease-in-out;
+}
+
+#sign:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 25px 5px rgba(34, 211, 238, 0.8);
+    inset: 0 0 10px rgba(34, 211, 238, 0.4);
